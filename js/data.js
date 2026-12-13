@@ -15,7 +15,7 @@ window.SITE = {
   recognition: [
     { kind: 'post', outlet: 'Bloomberg Center for Cities', title: 'Featured by the Bloomberg Center for Cities on LinkedIn',
       url: 'https://www.linkedin.com/feed/update/urn:li:ugcPost:7536151698415828992/',
-      thumb: '', date: '' },
+      thumb: 'assets/press/bloomberg-center-linkedin.jpg', date: '' },
     { kind: 'press', outlet: 'StateTech Magazine', title: 'Smart Cities Connect 2026: Cities Test Small Before Scaling AI and Data Projects',
       url: 'https://statetechmagazine.com/article/2026/10/smart-cities-connect-2026-cities-test-small-scaling-ai-and-data-projects',
       thumb: 'assets/press/statetech-smart-cities-connect.jpg', date: 'Oct 2026' },
