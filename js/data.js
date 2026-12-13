@@ -13,9 +13,9 @@ window.SITE = {
      thumb: path to a local image (e.g. 'assets/press/name.jpg'); if missing or broken, a styled tile is shown.
      Leave url empty to show a placeholder card. embed: iframe URL shown in place of a thumbnail card. */
   recognition: [
-    { kind: 'post', outlet: 'Bloomberg Center for Cities', title: 'Bloomberg Center for Cities feature',
+    { kind: 'post', outlet: 'Bloomberg Center for Cities', title: 'Featured by the Bloomberg Center for Cities on LinkedIn',
       url: 'https://www.linkedin.com/feed/update/urn:li:ugcPost:7536151698415828992/',
-      embed: 'https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7536151698415828992?compact=1', embedHeight: 399 },
+      thumb: '', date: '' },
     { kind: 'press', outlet: 'StateTech Magazine', title: 'Smart Cities Connect 2026: Cities Test Small Before Scaling AI and Data Projects',
       url: 'https://statetechmagazine.com/article/2026/10/smart-cities-connect-2026-cities-test-small-scaling-ai-and-data-projects',
       thumb: 'assets/press/statetech-smart-cities-connect.jpg', date: 'Oct 2026' },
