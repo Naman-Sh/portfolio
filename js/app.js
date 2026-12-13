@@ -118,6 +118,9 @@
   /* ---------- recognition card (press / video / post) ---------- */
   var RKIND = { video: 'Video', press: 'Press', post: 'Post' };
   function rcHtml(r) {
+    if (r.embed) {
+      return '<div class="rc rc-embed"><iframe src="' + esc(r.embed) + '" height="' + (r.embedHeight || 399) + '" title="' + esc(r.title || 'Embedded post') + '" loading="lazy" frameborder="0" allowfullscreen></iframe></div>';
+    }
     if (!r.url) {
       return '<div class="rc rc-empty"><div class="rc-thumb"><span>Coming soon</span></div>' +
         '<div class="rc-body"><span class="rc-kind">Placeholder</span><p class="rc-title">Next feature goes here</p></div></div>';

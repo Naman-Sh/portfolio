@@ -11,15 +11,17 @@ window.SITE = {
   email: 'namansharma.iitr@gmail.com',
   /* Homepage recognition strip (3 cards). kind: 'video' | 'press' | 'post'.
      thumb: path to a local image (e.g. 'assets/press/name.jpg'); if missing or broken, a styled tile is shown.
-     Leave url empty to show a placeholder card. */
+     Leave url empty to show a placeholder card. embed: iframe URL shown in place of a thumbnail card. */
   recognition: [
-    { kind: 'video', outlet: 'YouTube', title: 'MIT $100K Competition',
-      url: 'https://youtu.be/SSekvkT2WDA?t=426',
-      thumb: 'https://img.youtube.com/vi/SSekvkT2WDA/hqdefault.jpg', date: '' },
+    { kind: 'post', outlet: 'Bloomberg Center for Cities', title: 'Bloomberg Center for Cities feature',
+      url: 'https://www.linkedin.com/feed/update/urn:li:ugcPost:7536151698415828992/',
+      embed: 'https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7536151698415828992?compact=1', embedHeight: 399 },
     { kind: 'press', outlet: 'StateTech Magazine', title: 'Smart Cities Connect 2026: Cities Test Small Before Scaling AI and Data Projects',
       url: 'https://statetechmagazine.com/article/2026/10/smart-cities-connect-2026-cities-test-small-scaling-ai-and-data-projects',
       thumb: 'assets/press/statetech-smart-cities-connect.jpg', date: 'Oct 2026' },
-    { kind: 'post', outlet: '', title: '', url: '', thumb: '', date: '' }
+    { kind: 'video', outlet: 'YouTube', title: 'MIT $100K Competition',
+      url: 'https://youtu.be/SSekvkT2WDA?t=426',
+      thumb: 'https://img.youtube.com/vi/SSekvkT2WDA/hqdefault.jpg', date: '' }
   ],
 };
 

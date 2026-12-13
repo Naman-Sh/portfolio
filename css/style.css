@@ -338,3 +338,6 @@ a.rc:hover, a.rc:focus-visible { border-color: var(--accent); transform: transla
 .side-press .rc-play::after { left: 14px; top: 10px; border-left-width: 11px; border-top-width: 7px; border-bottom-width: 7px; }
 .p-after .press-h { margin-top: 48px; }
 .p-after .rcards { margin-top: 16px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+
+.rc-embed { background: #fff; }
+.rc-embed iframe { display: block; width: 100%; border: 0; background: #fff; }
